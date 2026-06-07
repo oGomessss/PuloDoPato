@@ -1,0 +1,1 @@
+Scoree = lerp(Scoree, global.BestScore, 0.01)
